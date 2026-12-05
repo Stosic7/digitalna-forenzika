@@ -1,0 +1,7 @@
+build/
+samples/kodak/
+samples/kodak-izvor/
+izlaz/
+__pycache__/
+*.pyc
+.DS_Store
